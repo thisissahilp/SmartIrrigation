@@ -19,15 +19,48 @@
 
 ## Screenshots
 
-| Pump Control & Watchdog Alert | Schedules & Quick Timer | Irrigation History |
-| :---: | :---: | :---: |
-| ![Pump Control & Watchdog Status](docs/screenshots/dashboard_pump_control.jpg) | ![Scheduled Irrigation & Timer Presets](docs/screenshots/schedules_and_timer.jpg) | ![Irrigation History](docs/screenshots/irrigation_history.jpg) |
-| *Pump status, ON/OFF controls, Emergency Stop, and today's summary* | *Recurring schedules and quick preset / custom timer controls* | *Filterable session log (`Completed`, `Interrupted`, `Scheduled`, `Manual`)* |
+<table align="center">
+  <tr>
+    <th align="center" width="260">Pump Control & Watchdog Alert</th>
+    <th align="center" width="260">Schedules & Quick Timer</th>
+    <th align="center" width="260">Irrigation History</th>
+  </tr>
+  <tr>
+    <td align="center" width="260">
+      <img src="docs/screenshots/dashboard_pump_control.jpg" width="220" alt="Pump Control & Watchdog Status" />
+    </td>
+    <td align="center" width="260">
+      <img src="docs/screenshots/schedules_and_timer.jpg" width="220" alt="Scheduled Irrigation & Timer Presets" />
+    </td>
+    <td align="center" width="260">
+      <img src="docs/screenshots/irrigation_history.jpg" width="220" alt="Irrigation History" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="260"><sub>Pump status, ON/OFF controls, Emergency Stop, and today's summary</sub></td>
+    <td align="center" width="260"><sub>Recurring schedules and quick preset / custom timer controls</sub></td>
+    <td align="center" width="260"><sub>Filterable session log (Completed, Interrupted, Scheduled, Manual)</sub></td>
+  </tr>
+</table>
 
-| System Safety & Status Notifications | Multilingual UI (Marathi) & Weather |
-| :---: | :---: |
-| ![Android System Notifications](docs/screenshots/android_notifications.jpg) | ![Marathi UI & Weather Forecast](docs/screenshots/marathi_weather_dashboard.jpg) |
-| *Safety interruption, missed, completed, and reconnection notifications* | *Marathi (`mr`) localization with live Open-Meteo weather card* |
+<table align="center">
+  <tr>
+    <th align="center" width="260">System Safety & Notifications</th>
+    <th align="center" width="260">Multilingual UI (Marathi) & Weather</th>
+  </tr>
+  <tr>
+    <td align="center" width="260">
+      <img src="docs/screenshots/android_notifications.jpg" width="220" alt="Android System Notifications" />
+    </td>
+    <td align="center" width="260">
+      <img src="docs/screenshots/marathi_weather_dashboard.jpg" width="220" alt="Marathi UI & Weather Forecast" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="260"><sub>Safety interruption, missed, completed, and reconnection alerts</sub></td>
+    <td align="center" width="260"><sub>Marathi (<code>mr</code>) localization with live Open-Meteo weather card</sub></td>
+  </tr>
+</table>
 
 ---
 
